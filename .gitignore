@@ -1,0 +1,11 @@
+raw_pdfs/
+raw_txt/
+raw_geology/
+raw_geologia/
+AGENTS.md
+PROJECT_CONTEXT.md
+staging/
+__pycache__/
+*.pyc
+*.tmp
+.venv/

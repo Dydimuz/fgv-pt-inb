@@ -1,0 +1,1082 @@
+{
+  "meta": {
+    "atualizado_em": "2026-12-22",
+    "materia": "ingles",
+    "total_questoes": 30,
+    "provas_incluidas": [
+      "CPRM - Pesq. Geociências (Eng. Ambiental) (2025)",
+      "DATAPREV - Analista de Processamento (2026)",
+      "DATAPREV - Eng. Segurança do Trabalho (2024)"
+    ],
+    "total_inb_2026": 30
+  },
+  "textos_base": {
+    "ING_FGV_2026_DATAPREV_T1": {
+      "titulo": "Text (DATAPREV - Analista de Processamento)",
+      "conteudo": "READ TEXT I AND ANSWER NEXT SEVEN QUESTIONS. TEXT I <u>AI is getting better at writing. Humans must get better at editing</u>. Writing is hard. For Franz Kafka, putting words on the page was a process of “unending torments”. George Orwell said it felt like “a long bout of some painful illness”. Hunter S. Thompson, a journalist, saw it as the opposite of sex: “only good when it’s over”. Now AI has come to the rescue. Large language models (LLMs) eagerly offer reams of text without any pain or torment. Bots can spew out emails (excellently), longer prose (passably) and poetry (poorly). To them, writer’s block is a 500-sheet pack of paper: any user of an LLM can produce as many words in a day as Kafka did in his life. For human writers this is a blessing and a curse. If you claim to be an author but use AI, you look like a fraud—bot-busting tools like Pangram are good at spotting when someone has had an AI helping hand. […] If LLMs keep improving, in a few years they could be as good as professional wordsmiths. In the meantime, though, their baggy prose puts a premium on editing skills. After all, even the best writers need a good editor to keep them sharp. Editing is something The Economist deals with day in, day out, so here are our tips for rewriting AI prose. First, commission well. George R.R. Martin once said the job of editors is to “clip the wings” of writers, and “tell them in which direction to fly”. When it comes to LLMs, that means giving clear instructions about exactly what you want, and asking them to refine their output as many times as necessary. You’ll get less pushback from machines than men. Mr Martin said editors were\n“the writer’s natural enemy”; AI would probably say “great observation!” and “love the enemy analogy!” Second, pay attention to detail. AI writers will make mistakes and offer phrases that sound good but mean nothing. They like to lavish their prose with Latinate words, talking about the “bidirectional flow” and how to “expedite grid enhancements”; remind them that Anglo-Saxon words are often punchier. They like clichéd metaphors: there are lots of “Achilles’ heels”. And AI tends to use the “rule of three” far more than humans. The Economist also likes this rhetorical trick. But whereas we try to group three sensible bits of advice, AI offers such redundant sentences as: “The mystery has been solved—not partially, not ambiguously, but definitively.” Such lines should be cut—definitively. Finally, know your audience. The editor is an intermediary between writer and reader. LLMs are sycophants and their smarmy tone is often off-key. If you are writing an email to break some bad news to your boss, tell your bot to skip the exclamation marks. AI can be pretentious or pontificating (it was trained on human writing, after all). Most people are short of time, but a verbose AI pins you to the wall like a bore at a party.\n“Write drunk, edit sober,” goes the old writers’ maxim. If that’s right, when the AI-human team gets down to work, the AIs will have all the fun. Adapted from https://www.economist.com/leaders/2026/07/30/ai-is-gettingbetter-at-writing-humans-must-get-better-at-editing",
+      "fonte": ""
+    },
+    "ING_FGV_2025_CPRM_T1": {
+      "titulo": "Text (CPRM - Pesq. Geociências (Eng. Ambiental))",
+      "conteudo": "Jadarite, described as ‘Earth's kryptonite twin,’ has potential to replace fossil fuels A plain-white mineral found in western Serbia has a name straight out of the comics and a chemical profile that battery makers crave. Called jadarite, also known as sodium-lithium- boron silicate hydroxide, was first pulled from drill cores in 2004 and officially recognized as a new mineral two years later. Geologists soon noticed that the formula on the sample label matched the faux “kryptonite” shown in a 2006 Superman film, minus the fluorine and the green glow. That pop-culture twist helped the discovery grab headlines, yet the real excitement lies in what the mineral could do for electric vehicles and renewable power storage. Jadarite occurs as dull, chalky nodules tucked inside fine-grained shale in the Jadar Valley. The host rocks formed in an ancient lake basin rich in volcanic ash, allowing lithium and boron to build up in the pore waters until the mineral crystallized. Those conditions have been found only in Serbia so far, making the deposit both unique and strategically valuable. Michael Page, a process chemist at Australia’s Nuclear Science and Technology Organisation (ANSTO), points out that the valley “is considered one of the largest lithium deposits in the world, making it a potential game-changer for the global green energy transition.” […] Serbian communities are not unanimous in welcoming the mine. Environmental groups warn that alkali-rich tailings could leak into the Jadar River and harm local agriculture. Independent studies have found elevated boron and lithium downstream of exploratory boreholes, fueling weekly protests in Belgrade. Supporters counter that rigorous water-management plans and sealed tailings cells can limit impacts, and that the economic gains, including thousands of skilled jobs, are hard to ignore. European automakers also see the project as a chance to shorten supply chains now dominated by South American brines and Chinese refiners. Whether or not the Jadar project reaches full production, the mineral has already altered the critical-minerals map. Its existence proves that lithium can concentrate outside traditional pegmatites and brines, broadening the hunt to basins once dismissed as uneconomic clay. Researchers are now experimenting with synthetic pathways, seeding gels of silica, borate, and lithium under lake-like conditions to see if jadarite can be grown on demand. Success could pave the way for engineered deposits that bypass mining altogether. For now, though, nature’s one known batch in western Serbia remains the focus of intense scientific, industrial, and public scrutiny. Adapted from https://www.earth.com/news/jadarite-described-as-earthskryptonite-twin-has-potential-to-replace-fossil-fuels/",
+      "fonte": ""
+    },
+    "ING_FGV_2024_DATAPREV_T1": {
+      "titulo": "Text (DATAPREV - Eng. Segurança do Trabalho)",
+      "conteudo": "Use the following TEXT to answer the next six questions. Technology Consultant Fast Track: How to Get Your Dream Job in IT Consulting (IT Consulting Career Guide). (English Edition) eBook Kindle only. Jumpstart your IT job search and land your dream job while your peers are still \"freshening up\" their resumes! Proven techniques to land your dream job as a high-paid IT consultant—you don’t want to miss these, if you are serious about a career in IT! Answers to IT consulting career questions most people fail to ask; actionable advice and real-life stories from seasoned IT consultants! As a fresh graduate looking for your first job, if you just do what almost everybody else is doing…you will land a hellhole job with lousy pay, long hours, nasty coworkers, and exclusively clients from hell (because you thought it was your only option to go forward in your career). If you are serious and can apply simple instructions, this book can help you become a high-paid IT consultant in your dream job by the end of the month! If you already have your first or second job in the field of IT, or even have 20 years of work experience, this book will tell you what a great option a career in IT consulting can be. With this book, you can find out why your current job is not satisfying your career aspirations and turn your career around for the better! Containing lessons from a PhD with 12 years of experience and 15,000 billable hours from Accenture and Coala, this is the book movers and shakers in the IT industry are talking about. Recommended by university professors, last-year students, as well as seasoned consultants. Even my mom says you have to read this book, or you have to answer to her! By reading this book, you will learn: What your college professor didn't tell you about the consulting business. The Pro’s and Con’s of a career in technology consulting. What other options do you have besides working for one of the global consulting giants such as Accenture, Capgemini, Deloitte, Ernst & Young (EY), KPMG, or PricewaterhouseCoopers (PwC). The must-have characteristics to succeed in IT consulting (if you don't have these, you are doomed to FAIL!). How to find your money-making niche in IT consulting. How to get the best results with the least possible effort in your job search. Best ways to prepare for the job interview in 30 minutes or less. What questions to ask in the interview to avoid nasty surprises when you are selected. Hear what others are saying: ★★★★★ “The book gives a strong and realistic description of IT consultancy. Thus, every IT student should read the book before they graduate as it will increase their probability of landing a dream job.” Samuli Pekkola, Professor, PhD, in Information Systems Sciences, Tampere University ★★★★★ “The book gives insight into technology consulting and provides great tips for job search. I believe it will be very valuable when I start looking for a position in IT. The section on how to stand out as a candidate for a job was an eyeopener.” Saku Sikiö, Information Systems Student, University of Jyväskylä ★★★★★ “This is the book I would have needed on the verge of graduation!” Teijo Kelander, MSc, Quality Consultant and Agile Coach ★★★★★ “If you are serious about IT consultancy as a profession, this book is a must-read! As a recruiter, I would prefer that applicants would better understand what this is all about.” Petteri Laamanen, MSc, CEO & Founder, Coala ★★★★★ “This book gave me valuable insights into the IT consultant’s working life, making it easier to consider the pros and cons in relation to my own values and goals.” Janita Kingelin, MSc, Marketing Manager, SoulCore ★ If you want great results in your technology consultant job search, get this book right now! <u>https://www.amazon.com.br/Technology-Consultant-Fast-Track-Consulting-</u> <u>ebook/dp/B0918JB48D</u>",
+      "fonte": ""
+    }
+  },
+  "questoes": [
+    {
+      "id": "ING_FGV_2026_DATAPREV_Q13",
+      "hash": "9b123ed67d3be4be",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "DATAPREV - Analista de Processamento",
+      "ano": 2026,
+      "nivel": "superior",
+      "numero_original": 13,
+      "texto_base_id": "ING_FGV_2026_DATAPREV_T1",
+      "enunciado": "Based on Text I, mark the statements below as true (T) or false (F). ( ) The first paragraph refers to authors who assert that writing is an easy task. ( ) At times, the tone of LLM-generated prose can be rather inappropriate. ( ) It is argued that nowadays editing has lost its relevance. The statements are, respectively,",
+      "alternativas": {
+        "A": "F – F – T.",
+        "B": "T – F – T.",
+        "C": "F – T – T.",
+        "D": "T – T – F.",
+        "E": "F – T – F."
+      },
+      "gabarito": "E",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2026_DATAPREV_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2026_DATAPREV_Q14",
+      "hash": "f14055eb60905c12",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "DATAPREV - Analista de Processamento",
+      "ano": 2026,
+      "nivel": "superior",
+      "numero_original": 14,
+      "texto_base_id": "ING_FGV_2026_DATAPREV_T1",
+      "enunciado": "In the expression “bout of some painful illness” (1st paragraph), <u>“bout”</u> can be replaced, without significant change in meaning, by",
+      "alternativas": {
+        "A": "cause.",
+        "B": "period.",
+        "C": "recovery.",
+        "D": "symptom.",
+        "E": "diagnosis."
+      },
+      "gabarito": "B",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2026_DATAPREV_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2026_DATAPREV_Q15",
+      "hash": "6c0e18622251fb23",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "DATAPREV - Analista de Processamento",
+      "ano": 2026,
+      "nivel": "superior",
+      "numero_original": 15,
+      "texto_base_id": "ING_FGV_2026_DATAPREV_T1",
+      "enunciado": "In the first paragraph, the sentence “Now AI has come to the rescue” means that LLMs can",
+      "alternativas": {
+        "A": "reduce memory loss.",
+        "B": "discard important data.",
+        "C": "win literary competitions.",
+        "D": "provide considerable help.",
+        "E": "avoid using personal input."
+      },
+      "gabarito": "D",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2026_DATAPREV_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2026_DATAPREV_Q16",
+      "hash": "6ac2360e58514da3",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "DATAPREV - Analista de Processamento",
+      "ano": 2026,
+      "nivel": "superior",
+      "numero_original": 16,
+      "texto_base_id": "ING_FGV_2026_DATAPREV_T1",
+      "enunciado": "“For human writers this is a blessing and a curse” (2nd paragraph) contains a(n)",
+      "alternativas": {
+        "A": "personification.",
+        "B": "repetition.",
+        "C": "command.",
+        "D": "antithesis.",
+        "E": "solution."
+      },
+      "gabarito": "D",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2026_DATAPREV_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2026_DATAPREV_Q17",
+      "hash": "2a818272829e436d",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "DATAPREV - Analista de Processamento",
+      "ano": 2026,
+      "nivel": "superior",
+      "numero_original": 17,
+      "texto_base_id": "ING_FGV_2026_DATAPREV_T1",
+      "enunciado": "The word <u>“like”</u> in “bot-busting tools like Pangram are good at spotting” (2nd paragraph) is used in the same way as in",
+      "alternativas": {
+        "A": "AI writers like to indulge in words that come from Latin.",
+        "B": "The likes of AI bots are changing the way humans write.",
+        "C": "Some AI programs tend to use words like “leveraging”.",
+        "D": "Editors know what texts written by AI tools look like.",
+        "E": "LLMs like to use predictable figurative expressions."
+      },
+      "gabarito": "C",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2026_DATAPREV_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2026_DATAPREV_Q18",
+      "hash": "e928f1a1be0f48d8",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "DATAPREV - Analista de Processamento",
+      "ano": 2026,
+      "nivel": "superior",
+      "numero_original": 18,
+      "texto_base_id": "ING_FGV_2026_DATAPREV_T1",
+      "enunciado": "In the sentence “Anglo-Saxon words are often punchier” (5th paragraph), <u>“punchier”</u> indicates that these words tend to be more",
+      "alternativas": {
+        "A": "complex and obscure.",
+        "B": "powerful and effective.",
+        "C": "mysterious and intricate.",
+        "D": "formal and sophisticated.",
+        "E": "ambiguous and confusing."
+      },
+      "gabarito": "B",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2026_DATAPREV_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2026_DATAPREV_Q19",
+      "hash": "0d69fb400079b4f4",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "DATAPREV - Analista de Processamento",
+      "ano": 2026,
+      "nivel": "superior",
+      "numero_original": 19,
+      "texto_base_id": "ING_FGV_2026_DATAPREV_T1",
+      "enunciado": "The action mentioned in “skip the exclamation marks” (6th paragraph) is semantically equivalent to",
+      "alternativas": {
+        "A": "bring in.",
+        "B": "carry on.",
+        "C": "put back.",
+        "D": "leave out.",
+        "E": "move around. READ TEXT II AND ANSWER NEXT TWO QUESTIONS. TEXT II From: <u>https://www.rishabhsoft.com/wp-content/uploads/2024/01/Blog\\Pros-and-</u> <u>Cons-of-Cloud-Computing_Image.jpg</u>"
+      },
+      "gabarito": "D",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2026_DATAPREV_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2026_DATAPREV_Q20",
+      "hash": "4ac152f8f2318525",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "DATAPREV - Analista de Processamento",
+      "ano": 2026,
+      "nivel": "superior",
+      "numero_original": 20,
+      "texto_base_id": "ING_FGV_2026_DATAPREV_T1",
+      "enunciado": "As regards the pros and cons of cloud computing, analyse the assertions below: I. It may adjust resources depending on the needs. II. It can reduce spending according to usage. III. It is immune to all types of cyberattacks. Choose the correct answer.",
+      "alternativas": {
+        "A": "Only I is correct.",
+        "B": "Both I and II are correct.",
+        "C": "Both I and III are correct.",
+        "D": "Both II and III are correct.",
+        "E": "All three assertions are correct."
+      },
+      "gabarito": "B",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2026_DATAPREV_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2026_DATAPREV_Q21",
+      "hash": "12792e498df9f90f",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "DATAPREV - Analista de Processamento",
+      "ano": 2026,
+      "nivel": "superior",
+      "numero_original": 21,
+      "texto_base_id": "ING_FGV_2026_DATAPREV_T1",
+      "enunciado": "The term <u>“vendor lock-in”</u> indicates the customer is in a situation that is",
+      "alternativas": {
+        "A": "binding.",
+        "B": "negligible.",
+        "C": "forbidden.",
+        "D": "disengaged.",
+        "E": "unrestricted. READ TEXT III AND ANSWER NEXT THREE QUESTIONS. TEXT III From: https://images.cartoonstock.com/lowres/computers-file_cabinet-filepaperwork-unhackable-security-CS630961_low.jpg"
+      },
+      "gabarito": "A",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2026_DATAPREV_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2026_DATAPREV_Q22",
+      "hash": "64efa7a5b5c77144",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "DATAPREV - Analista de Processamento",
+      "ano": 2026,
+      "nivel": "superior",
+      "numero_original": 22,
+      "texto_base_id": "ING_FGV_2026_DATAPREV_T1",
+      "enunciado": "The saying that best expresses the point of this cartoon is",
+      "alternativas": {
+        "A": "beauty is in the eye of the beholder.",
+        "B": "the new broom sweeps clean.",
+        "C": "every cloud has a silver lining.",
+        "D": "health is wealth.",
+        "E": "old is gold."
+      },
+      "gabarito": "E",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2026_DATAPREV_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2026_DATAPREV_Q23",
+      "hash": "b9fe0426264ff990",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "DATAPREV - Analista de Processamento",
+      "ano": 2026,
+      "nivel": "superior",
+      "numero_original": 23,
+      "texto_base_id": "ING_FGV_2026_DATAPREV_T1",
+      "enunciado": "The phrasal verb <u>“looking for”</u> can be replaced, without significant change of meaning, by",
+      "alternativas": {
+        "A": "seeking.",
+        "B": "finding.",
+        "C": "picking.",
+        "D": "acquiring.",
+        "E": "surveying."
+      },
+      "gabarito": "A",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2026_DATAPREV_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2026_DATAPREV_Q24",
+      "hash": "66733df22d9daf15",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "DATAPREV - Analista de Processamento",
+      "ano": 2026,
+      "nivel": "superior",
+      "numero_original": 24,
+      "texto_base_id": "ING_FGV_2026_DATAPREV_T1",
+      "enunciado": "In the cartoon, the adjective <u>“non-hackable”</u> refers to a system that cannot be",
+      "alternativas": {
+        "A": "set up.",
+        "B": "turned off.",
+        "C": "shut down.",
+        "D": "broken into.",
+        "E": "brought back."
+      },
+      "gabarito": "D",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2026_DATAPREV_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2025_CPRM_Q11",
+      "hash": "e535ca1bc5a4799c",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "CPRM - Pesq. Geociências (Eng. Ambiental)",
+      "ano": 2025,
+      "nivel": "superior",
+      "numero_original": 11,
+      "texto_base_id": "ING_FGV_2025_CPRM_T1",
+      "enunciado": "Based on the information provided by the text, mark the statements below as true (T) or false (F). ( ) Jadarite resembles to some extent a mineral previously depicted in fiction. ( ) Environmentalists support the Jadar project due to its harmless effects. ( ) Experimental work is underway to assess the possibility of producing the mineral upon request. The statements are, respectively",
+      "alternativas": {
+        "A": "F – F – T.",
+        "B": "T – F – F.",
+        "C": "T – F – T.",
+        "D": "F – T – F.",
+        "E": "T – T – F."
+      },
+      "gabarito": "C",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2025_CPRM_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2025_CPRM_Q12",
+      "hash": "ba7abe8fe8a7d08d",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "CPRM - Pesq. Geociências (Eng. Ambiental)",
+      "ano": 2025,
+      "nivel": "superior",
+      "numero_original": 12,
+      "texto_base_id": "ING_FGV_2025_CPRM_T1",
+      "enunciado": "In the second paragraph, the text informs that the discovery",
+      "alternativas": {
+        "A": "went unnoticed.",
+        "B": "fell on deaf ears.",
+        "C": "was brushed aside.",
+        "D": "dominated the news.",
+        "E": "remained overlooked."
+      },
+      "gabarito": "D",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2025_CPRM_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2025_CPRM_Q13",
+      "hash": "8d8122df0d84b84d",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "CPRM - Pesq. Geociências (Eng. Ambiental)",
+      "ano": 2025,
+      "nivel": "superior",
+      "numero_original": 13,
+      "texto_base_id": "ING_FGV_2025_CPRM_T1",
+      "enunciado": "In the fragment “a chemical profile that battery makers crave” (1st paragraph), the verb is close in meaning to",
+      "alternativas": {
+        "A": "put forward.",
+        "B": "yearn for.",
+        "C": "find out.",
+        "D": "trade in.",
+        "E": "dig up."
+      },
+      "gabarito": "B",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2025_CPRM_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2025_CPRM_Q14",
+      "hash": "9cf66743ccf9ac33",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "CPRM - Pesq. Geociências (Eng. Ambiental)",
+      "ano": 2025,
+      "nivel": "superior",
+      "numero_original": 14,
+      "texto_base_id": "ING_FGV_2025_CPRM_T1",
+      "enunciado": "In the fourth paragraph, the process chemist’s opinion about the Jadar Valley is that it is",
+      "alternativas": {
+        "A": "too barren.",
+        "B": "overly arid.",
+        "C": "quite bleak.",
+        "D": "rather haunted.",
+        "E": "pretty promising."
+      },
+      "gabarito": "E",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2025_CPRM_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2025_CPRM_Q15",
+      "hash": "3674b90e439d617d",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "CPRM - Pesq. Geociências (Eng. Ambiental)",
+      "ano": 2025,
+      "nivel": "superior",
+      "numero_original": 15,
+      "texto_base_id": "ING_FGV_2025_CPRM_T1",
+      "enunciado": "Based on the last paragraph, analyse the assertions below: I. Scientific experimentation might do away with the need for mining. II. Currently, interest in jadarite deposits seems to be waning. III. It is highly unlikely that the deposits found in Serbia will reshape the future of energy. Choose the correct answer.",
+      "alternativas": {
+        "A": "Only I is correct.",
+        "B": "Only II is correct.",
+        "C": "Only III is correct.",
+        "D": "Only I and II are correct.",
+        "E": "All three assertions are correct. <u>Metodologia Científica</u>"
+      },
+      "gabarito": "A",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2025_CPRM_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2025_CPRM_Q16",
+      "hash": "96a5ce1459f9e125",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "CPRM - Pesq. Geociências (Eng. Ambiental)",
+      "ano": 2025,
+      "nivel": "superior",
+      "numero_original": 16,
+      "texto_base_id": "ING_FGV_2025_CPRM_T1",
+      "enunciado": "Um pesquisador, ao analisar dados de concentração de uma substância X em amostras coletadas em uma região de estudo, observa valores elevados em uma área específica, sem fontes aparentes na superfície. A anomalia coincide com uma zona onde estudos prévios identificaram condições geológicas favoráveis ao transporte de substâncias. Assinale a opção que apresenta a formulação de uma hipótese de pesquisa científica válida e testável para explicar o fenômeno.",
+      "alternativas": {
+        "A": "A concentração elevada da substância X pode ter diferentes causas, incluindo fatores climáticos e geológicos, que deverão ser objeto de futuras investigações exploratórias.",
+        "B": "O transporte subsuperficial da substância X através das condições geológicas favoráveis está causando as concentrações elevadas observadas na área, explicando a anomalia detectada.",
+        "C": "O estudo detalhado dessa anomalia certamente comprovará a existência de um novo processo geoquímico de transporte de substâncias na região.",
+        "D": "A concentração elevada da substância X é um fenômeno complexo, cuja origem ainda não foi identificada e deverá ser analisada por métodos geoquímicos avançados.",
+        "E": "Por que esta região apresenta concentrações elevadas da substância X sem fontes aparentes na superfície?"
+      },
+      "gabarito": "B",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2025_CPRM_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2025_CPRM_Q17",
+      "hash": "bf881f88faf395a5",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "CPRM - Pesq. Geociências (Eng. Ambiental)",
+      "ano": 2025,
+      "nivel": "superior",
+      "numero_original": 17,
+      "texto_base_id": "ING_FGV_2025_CPRM_T1",
+      "enunciado": "Um grupo de pesquisadores planeja conduzir um estudo quantitativo de longo prazo, com o objetivo de identificar possíveis relações entre variáveis observadas em um sistema natural monitorado por cinco anos. O êxito do estudo depende de uma sequência metodológica coerente e aderente aos princípios da pesquisa científica. Assinale a opção que apresenta a ordem lógica e tecnicamente adequada para o desenvolvimento do projeto.",
+      "alternativas": {
+        "A": "Coleta preliminar; análise exploratória; definição e validação de instrumentos; formulação da hipótese; conclusões.",
+        "B": "Formulação da hipótese; análise estatística; coleta sem delineamento; revisão bibliográfica; divulgação.",
+        "C": "Revisão bibliográfica e formulação da hipótese; delineamento metodológico e plano amostral; coleta e validação dos dados; análise integrada dos resultados; elaboração das conclusões.",
+        "D": "Revisão bibliográfica; coleta inicial; formulação da hipótese após os dados; ajustes metodológicos; apresentação dos resultados.",
+        "E": "Planejamento amostral; aquisição e calibração de equipamentos; coleta de dados; formulação da hipótese a partir dos achados; interpretação e divulgação."
+      },
+      "gabarito": "C",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2025_CPRM_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2025_CPRM_Q18",
+      "hash": "e753d4b000ec47df",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "CPRM - Pesq. Geociências (Eng. Ambiental)",
+      "ano": 2025,
+      "nivel": "superior",
+      "numero_original": 18,
+      "texto_base_id": "ING_FGV_2025_CPRM_T1",
+      "enunciado": "Para elaborar um mapa preliminar da distribuição de uma propriedade Y em uma área de 5 km², a equipe deve empregar um plano amostral exploratório. A estratégia mais adequada é",
+      "alternativas": {
+        "A": "distribuir amostras em malha regular e espaçada, cobrindo toda a área.",
+        "B": "concentrar as amostras nas zonas de maior declividade.",
+        "C": "escolher aleatoriamente pontos próximos às vias de acesso.",
+        "D": "coletar apenas uma amostra central representativa.",
+        "E": "priorizar áreas com vegetação mais densa para aumentar a variabilidade."
+      },
+      "gabarito": "A",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2025_CPRM_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2025_CPRM_Q19",
+      "hash": "4da55c94ffa24f0d",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "CPRM - Pesq. Geociências (Eng. Ambiental)",
+      "ano": 2025,
+      "nivel": "superior",
+      "numero_original": 19,
+      "texto_base_id": "ING_FGV_2025_CPRM_T1",
+      "enunciado": "Durante a revisão de um relatório técnico, um pesquisador observa que a tabela de resultados apresenta o título abaixo da tabela, omite as unidades de medida e substitui valores “não determinados” por zero. Considerando as normas e boas práticas de comunicação científica, a forma correta de apresentação seria",
+      "alternativas": {
+        "A": "manter o título abaixo e indicar as unidades apenas no texto do relatório.",
+        "B": "incluir o título abaixo, mas registrar os valores “ND” na tabela.",
+        "C": "deslocar o título para a lateral, mantendo o zero para representar ausência de dados.",
+        "D": "posicionar o título acima da tabela, incluir as unidades nas colunas e indicar “ND” nos casos não determinados.",
+        "E": "manter o título e as unidades no mesmo campo inferior, substituindo “ND” por hífen."
+      },
+      "gabarito": "D",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2025_CPRM_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2025_CPRM_Q20",
+      "hash": "b1c050e458ce5e5c",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "CPRM - Pesq. Geociências (Eng. Ambiental)",
+      "ano": 2025,
+      "nivel": "superior",
+      "numero_original": 20,
+      "texto_base_id": "ING_FGV_2025_CPRM_T1",
+      "enunciado": "Durante a análise de séries temporais, um pesquisador propõe a hipótese de que determinadas condições da variável W influenciam positivamente a diversidade de elementos Z. Para testar essa hipótese de modo estatisticamente robusto, o objetivo metodológico mais adequado é",
+      "alternativas": {
+        "A": "comparar a diversidade de Z entre grupos de observações categorizados segundo as condições de W, controlando fatores temporais.",
+        "B": "estimar a variância conjunta de W e Z em toda a série, sem distinção de períodos.",
+        "C": "verificar se a média de W difere significativamente entre diferentes janelas temporais.",
+        "D": "correlacionar Z apenas com o tempo, excluindo W para evitar multicolinearidade.",
+        "E": "ajustar um modelo descritivo de W e discutir qualitativamente seus efeitos sobre Z."
+      },
+      "gabarito": "A",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2025_CPRM_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2024_DATAPREV_Q14",
+      "hash": "0da2c0216e41ac84",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "DATAPREV - Eng. Segurança do Trabalho",
+      "ano": 2024,
+      "nivel": "superior",
+      "numero_original": 14,
+      "texto_base_id": "ING_FGV_2024_DATAPREV_T1",
+      "enunciado": "What information is in TEXT?",
+      "alternativas": {
+        "A": "Tips on an in-person appraisal to be a successful IT consultant.",
+        "B": "A review on a guide to foster the possibility of being successful in finding your Dream Job in IT Consulting, despite your experience.",
+        "C": "Challenge only beginners to read a guide well written and recommended by professors in the IT scenario.",
+        "D": "The reasons one should buy the guide to be a successful IT consultant abroad.",
+        "E": "It is a well explained guide to enhance people’s desire to find a dream internship despite their social status."
+      },
+      "gabarito": "B",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2024_DATAPREV_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2024_DATAPREV_Q15",
+      "hash": "8f9213458edc721e",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "DATAPREV - Eng. Segurança do Trabalho",
+      "ano": 2024,
+      "nivel": "superior",
+      "numero_original": 15,
+      "texto_base_id": "ING_FGV_2024_DATAPREV_T1",
+      "enunciado": "In the excerpt in TEXT “Recommended by university professors, last-year students, as well as seasoned consultants. Even my mom says you have to read this book, or you have to answer to <u>her!”</u> The pronoun <u>her</u> refers to",
+      "alternativas": {
+        "A": "consultants.",
+        "B": "book.",
+        "C": "students.",
+        "D": "professors.",
+        "E": "mom."
+      },
+      "gabarito": "E",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2024_DATAPREV_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2024_DATAPREV_Q16",
+      "hash": "835bc07f59fb640b",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "DATAPREV - Eng. Segurança do Trabalho",
+      "ano": 2024,
+      "nivel": "superior",
+      "numero_original": 16,
+      "texto_base_id": "ING_FGV_2024_DATAPREV_T1",
+      "enunciado": "In the sentence taken from TEXT “The book gives a strong and realistic description of IT consultancy. <u>Thus</u>, every IT student should read the book before they graduate as it will increase their probability of landing a dream job.” The underlined linker introduces",
+      "alternativas": {
+        "A": "a condition.",
+        "B": "an example.",
+        "C": "an effect.",
+        "D": "an order.",
+        "E": "a reason."
+      },
+      "gabarito": "C",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2024_DATAPREV_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2024_DATAPREV_Q17",
+      "hash": "f9eb8bd163c4c462",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "DATAPREV - Eng. Segurança do Trabalho",
+      "ano": 2024,
+      "nivel": "superior",
+      "numero_original": 17,
+      "texto_base_id": "ING_FGV_2024_DATAPREV_T1",
+      "enunciado": "“With this book, you can find out why your current job is not satisfying your career aspirations <u>and</u> turn your career around for the better!” The discourse marker <u>and</u> used in TEXT is similar in meaning to",
+      "alternativas": {
+        "A": "hence.",
+        "B": "whereas.",
+        "C": "unless.",
+        "D": "moreover.",
+        "E": "meanwhile."
+      },
+      "gabarito": "D",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2024_DATAPREV_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2024_DATAPREV_Q18",
+      "hash": "cd095f27c9a0d3cf",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "DATAPREV - Eng. Segurança do Trabalho",
+      "ano": 2024,
+      "nivel": "superior",
+      "numero_original": 18,
+      "texto_base_id": "ING_FGV_2024_DATAPREV_T1",
+      "enunciado": "By the end of TEXT six people assessed the guide. One of them said that he should have had the opportunity to study on the guide on the brick of graduating. Choose the person who said that.",
+      "alternativas": {
+        "A": "Saku Sikiö",
+        "B": "Petteri Laamanen",
+        "C": "Samuli Pekkola",
+        "D": "Janita Kingelin",
+        "E": "Teijo Kelander Use the following TEXT to answer the next two questions. It's not often we write about printers here on the Giz, but Brother's new MPrint MW-260 gets honorable mention for being the world's thinnest printer. It can print up to 20 pages per minute from any PC, Pocket PC, or Windows Mobile handheld. Best of all, it also prints over Bluetooth (in addition to your standard USB). No word on pricing or availability, but this is a 1-pound printer we wouldn't mind adding to our travel bag. It’s worth buying! Louis Ramirez <u>http://www.gizmodo.com/</u>"
+      },
+      "gabarito": "E",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2024_DATAPREV_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2024_DATAPREV_Q19",
+      "hash": "7156e6ea9aedab3f",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "DATAPREV - Eng. Segurança do Trabalho",
+      "ano": 2024,
+      "nivel": "superior",
+      "numero_original": 19,
+      "texto_base_id": "ING_FGV_2024_DATAPREV_T1",
+      "enunciado": "The pronoun <u>“it”</u> in <u>“It</u> can print up to 20 pages per minute from any PC, Pocket PC, or Windows Mobile handheld”, taken from TEXT, refers to",
+      "alternativas": {
+        "A": "Computer.",
+        "B": "Pocket PC.",
+        "C": "Window Mobile handheld.",
+        "D": "MPrint MW-260.",
+        "E": "Bluetooth."
+      },
+      "gabarito": "D",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2024_DATAPREV_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2024_DATAPREV_Q20",
+      "hash": "6d9b10f4d2dcbff3",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "DATAPREV - Eng. Segurança do Trabalho",
+      "ano": 2024,
+      "nivel": "superior",
+      "numero_original": 20,
+      "texto_base_id": "ING_FGV_2024_DATAPREV_T1",
+      "enunciado": "In the sentence “No word on pricing or availability, but this is <u>a 1-</u> <u>pound printer</u> we wouldn't mind adding to our travel bag”. The expression <u>“... a 1-pound printer”</u> taken from TEXT is referring to",
+      "alternativas": {
+        "A": "The weight of the printer.",
+        "B": "The price of the printer.",
+        "C": "The printer serial number.",
+        "D": "The printer stock availability.",
+        "E": "The printer sale. Use the following TEXT to answer the next four questions. Research-Article How to be a successful app developer: lessons from the simulation of an app ecosystem Soo Ling Lim, Peter J. Bentley Abstract App developers are constantly competing against each other to win more downloads for their apps. With hundreds of thousands of apps in these online stores, what strategy should a developer use to be successful? Should they innovate, make many similar apps, optimize their own apps or just copy the apps of others? Looking more deeply, how does a complex app ecosystem perform when developers choose to use different strategies? This paper investigates these questions using AppEco, the first Artificial Life model of mobile application ecosystems. In AppEco, developer agents build and upload apps to the app store; user agents browse the store and download the apps. A distinguishing feature of AppEco is the explicit modelling of apps as artefacts. In this work we use AppEco to simulate Apple's iOS app ecosystem and investigate common developer strategies, evaluating them in terms of downloads received, app diversity, and adoption rate. <u>https://dl.acm.org/doi/10.1145/2384697.2384698</u>"
+      },
+      "gabarito": "A",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2024_DATAPREV_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    },
+    {
+      "id": "ING_FGV_2024_DATAPREV_Q21",
+      "hash": "5674f845fe221277",
+      "materia": "ingles",
+      "banca": "FGV",
+      "tipo_questao": "multipla_escolha",
+      "prova": "DATAPREV - Eng. Segurança do Trabalho",
+      "ano": 2024,
+      "nivel": "superior",
+      "numero_original": 21,
+      "texto_base_id": "ING_FGV_2024_DATAPREV_T1",
+      "enunciado": "According to TEXT it can be said that",
+      "alternativas": {
+        "A": "This essay is concerned not only about apps but also about successful web developers.",
+        "B": "The Text is an academic piece of writing.",
+        "C": "Artificial Intelligence has created app store.",
+        "D": "App developers are addicted to AppEco.",
+        "E": "AppEco is a website known around the world by foreigners."
+      },
+      "gabarito": "B",
+      "gabarito_status": "definitivo",
+      "tema_id": 1,
+      "tema_slug": "compreensao_textos_tecnicos",
+      "tema_nome": "Compreensão de Textos Técnicos",
+      "subtemas": [
+        "compreensao",
+        "ingles_tecnico"
+      ],
+      "comentario": "",
+      "sublinhado_recuperado": false,
+      "arquivo_origem": "FGV_2024_DATAPREV_prova.pdf",
+      "editais": [
+        "inb_2026"
+      ]
+    }
+  ]
+}

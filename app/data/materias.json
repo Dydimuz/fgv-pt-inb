@@ -1,0 +1,126 @@
+{
+  "edital": "INB 01/2026 — Geólogo (Nível Superior · Banca FGV)",
+  "modelos": [
+    {
+      "id": "completo",
+      "nome": "Banco Completo",
+      "subtitulo": "Agregador de Questões · Todas as Bancas",
+      "descricao": "Todas as questões reais de concursos disponíveis (sem cursinhos/inéditas).",
+      "usa_pesos": false,
+      "tem_simulado_oficial": false
+    },
+    {
+      "id": "inb_2026",
+      "nome": "INB 2026 (Geólogo)",
+      "subtitulo": "Edital INB 01/2026 · Geólogo (FGV · /150 pts)",
+      "descricao": "Filtra apenas os temas, pesos e critérios eliminatórios do Edital INB 01/2026.",
+      "usa_pesos": true,
+      "tem_simulado_oficial": true,
+      "criterios_eliminatorios": {
+        "nao_zerar_disciplina": true,
+        "min_modulo_ii_pts": 45,
+        "min_total_pts": 75,
+        "total_max_pts": 150
+      }
+    }
+  ],
+  "criterios_eliminatorios": {
+    "nao_zerar_disciplina": true,
+    "min_modulo_ii_pts": 45,
+    "min_total_pts": 75,
+    "total_max_pts": 150
+  },
+  "materias": [
+    {
+      "id": "geologia",
+      "nome": "Geologia",
+      "nome_completo": "Conhecimentos Específicos — Geólogo",
+      "short_label": "GEO",
+      "modulo": 2,
+      "questoes_prova": 30,
+      "peso": 3,
+      "max_pts": 90,
+      "tem_filtro_banca": true,
+      "arquivo": "./data/geologia.json",
+      "instrucao_autopsia": "Classifique cada erro em um dos 4 baldes de Geologia: (1) Lacuna Conceitual; (2) Classificação/Fórmula/Escala; (3) Leitura/Pegadinha; (4) Legislação Mineral/Ambiental. Aponte a regra ou conceito exato e como não errar novamente.",
+      "temas": [
+        { "id": 1, "slug": "geologia_geral", "nome": "Geologia Geral, Hidrogeologia e Ambiental", "editais": ["inb_2026"] },
+        { "id": 2, "slug": "mineralogia", "nome": "Mineralogia e Cristalografia", "editais": ["inb_2026"] },
+        { "id": 3, "slug": "topografia", "nome": "Topografia", "editais": ["inb_2026"] },
+        { "id": 4, "slug": "cartografia", "nome": "Cartografia", "editais": ["inb_2026"] },
+        { "id": 5, "slug": "geodesia", "nome": "Geodésia e GNSS/SIRGAS2000", "editais": ["inb_2026"] },
+        { "id": 6, "slug": "petrografia_ignea", "nome": "Petrografia Ígnea e Magmatismo", "editais": ["inb_2026"] },
+        { "id": 7, "slug": "sedimentologia", "nome": "Sedimentologia e Intemperismo", "editais": ["inb_2026"] },
+        { "id": 8, "slug": "geofisica", "nome": "Geofísica", "editais": [] },
+        { "id": 9, "slug": "geotecnia_engenharia", "nome": "Geotecnia, Mecânica dos Solos e Rochas", "editais": [] },
+        { "id": 10, "slug": "bacias_estrati_brasil", "nome": "Bacias Sedimentares, Estratigrafia e Geologia do Brasil", "editais": [] },
+        { "id": 11, "slug": "metamorfica_estrutural", "nome": "Petrologia Metamórfica e Geologia Estrutural", "editais": [] },
+        { "id": 12, "slug": "geoquimica_economica", "nome": "Geoquímica, Geologia Econômica e Prospecção", "editais": [] },
+        { "id": 13, "slug": "paleontologia_outros", "nome": "Paleontologia e Outros Temas", "editais": [] }
+      ]
+    },
+    {
+      "id": "portugues",
+      "nome": "Português",
+      "nome_completo": "Língua Portuguesa",
+      "short_label": "PT",
+      "modulo": 1,
+      "questoes_prova": 10,
+      "peso": 3,
+      "max_pts": 30,
+      "tem_filtro_banca": false,
+      "arquivo": "./data/portugues.json",
+      "instrucao_autopsia": "Classifique cada erro em um dos 4 baldes de Português FGV: (1) Interpretação/Inferência; (2) Regra Gramatical/Norma Culta; (3) Pegadinha FGV/Distrator; (4) Vocabulário/Semântica. Indique o distrator que atraiu e o padrão da banca.",
+      "temas": [
+        { "id": 1, "slug": "interpretacao_e_modos", "nome": "Interpretação, Coesão e Modos Discursivos", "editais": ["inb_2026"] },
+        { "id": 2, "slug": "tipos_textuais_e_estrutura_frase", "nome": "Tipos Textuais, Estrutura da Frase e Pontuação", "editais": ["inb_2026"] },
+        { "id": 3, "slug": "sintaxe_e_discurso", "nome": "Sintaxe e Tipos de Discurso", "editais": ["inb_2026"] },
+        { "id": 4, "slug": "linguagem_e_classes", "nome": "Linguagem, Formação e Classes de Palavras", "editais": ["inb_2026"] },
+        { "id": 5, "slug": "semantica", "nome": "Semântica", "editais": ["inb_2026"] },
+        { "id": 6, "slug": "dicionarios", "nome": "Dicionários e Verbetes", "editais": ["inb_2026"] },
+        { "id": 7, "slug": "vocabulario_e_ortografia", "nome": "Vocabulário e Ortografia", "editais": ["inb_2026"] }
+      ]
+    },
+    {
+      "id": "normas",
+      "nome": "Normas",
+      "nome_completo": "Conhecimentos de Normas",
+      "short_label": "NORM",
+      "modulo": 1,
+      "questoes_prova": 10,
+      "peso": 2,
+      "max_pts": 20,
+      "tem_filtro_banca": true,
+      "arquivo": "./data/normas.json",
+      "instrucao_autopsia": "Classifique cada erro em um dos 4 baldes de Normas INB: (1) Lei Seca/Prazo; (2) Competência de Órgão/ANSN-CNEN; (3) Interpretação de Caso Prático FGV; (4) Conceito Técnico NR/Qualidade. Cite o dispositivo ou norma exata.",
+      "temas": [
+        { "id": 1, "slug": "normas_adm_integridade", "nome": "Administração Pública e Integridade", "editais": ["inb_2026"] },
+        { "id": 2, "slug": "lgpd_seguranca_info", "nome": "LGPD e Segurança da Informação", "editais": ["inb_2026"] },
+        { "id": 3, "slug": "seguranca_nuclear", "nome": "Segurança Nuclear, ANSN e CNEN", "editais": ["inb_2026"] },
+        { "id": 4, "slug": "nr01_sst", "nome": "NR-01, GRO/PGR e SST", "editais": ["inb_2026"] },
+        { "id": 5, "slug": "normas_ambientais", "nome": "Normas Ambientais e Resíduos", "editais": ["inb_2026"] },
+        { "id": 6, "slug": "normas_industriais_qualidade", "nome": "Qualidade e Gestão de Processos", "editais": ["inb_2026"] },
+        { "id": 7, "slug": "outras_normas_leis", "nome": "Outras Normas e Legislação Específica", "editais": [] }
+      ]
+    },
+    {
+      "id": "ingles",
+      "nome": "Inglês",
+      "nome_completo": "Língua Inglesa",
+      "short_label": "ING",
+      "modulo": 1,
+      "questoes_prova": 10,
+      "peso": 1,
+      "max_pts": 10,
+      "tem_filtro_banca": false,
+      "arquivo": "./data/ingles.json",
+      "instrucao_autopsia": "Classifique cada erro em um dos 4 baldes de Inglês Técnico: (1) Compreensão/Inferência; (2) Vocabulário Técnico/Falso Cognato; (3) Coesão/Referência; (4) Estrutura Técnica.",
+      "temas": [
+        { "id": 1, "slug": "compreensao_textos_tecnicos", "nome": "Compreensão de Textos Técnicos", "editais": ["inb_2026"] },
+        { "id": 2, "slug": "vocabulario_tecnico_instrumental", "nome": "Vocabulário Técnico Instrumental", "editais": ["inb_2026"] },
+        { "id": 3, "slug": "estrategias_leitura", "nome": "Estratégias de Leitura", "editais": ["inb_2026"] },
+        { "id": 4, "slug": "textos_normativos_tecnicos", "nome": "Textos Normativos e Técnicos", "editais": ["inb_2026"] }
+      ]
+    }
+  ]
+}

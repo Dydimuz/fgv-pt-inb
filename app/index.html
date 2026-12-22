@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>GeoQuestões — Banco de Questões de Concursos</title>
+  <meta name="description" content="Agregador de questões reais de concursos (Geologia, Português, Normas e Inglês) com filtro opcional por edital (INB 2026 — Geólogo) e autópsia guiada em Markdown.">
+  <meta name="theme-color" content="#0d1117">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="GeoQuestões">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Loading -->
+    <div id="view-loading" class="view view-center">
+      <div class="spinner" aria-hidden="true"></div>
+      <p id="loading-message" class="muted">Carregando banco de questões...</p>
+    </div>
+
+    <!-- Error -->
+    <div id="view-error" class="view view-center hidden">
+      <div class="card error-card">
+        <h2>Erro ao carregar dados</h2>
+        <p id="error-message" class="muted"></p>
+        <button id="btn-retry-load" class="btn btn-primary" type="button">Tentar novamente</button>
+      </div>
+    </div>
+
+    <!-- HOME -->
+    <section id="view-home" class="view hidden" aria-label="Início">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-badge">GQ</div>
+          <div>
+            <h1 class="brand-title">GeoQuestões</h1>
+            <p id="brand-subtitle" class="brand-sub">Agregador de Questões · Todas as Bancas</p>
+          </div>
+        </div>
+        <button id="btn-open-settings" class="icon-btn" type="button" aria-label="Configurações e backup">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+        </button>
+      </header>
+
+      <!-- Edital / Modelo Switcher -->
+      <section class="edital-bar" aria-label="Modelo de estudo">
+        <div class="edital-bar-head">
+          <span class="edital-bar-label">Modelo / Edital</span>
+          <span id="edital-hint" class="muted small">Todas as questões reais disponíveis</span>
+        </div>
+        <div id="edital-switcher" class="segmented" role="group" aria-label="Selecionar modelo de edital">
+          <button type="button" class="seg-btn active" data-edital="completo">Banco Completo</button>
+          <button type="button" class="seg-btn" data-edital="inb_2026">INB 2026 (Geólogo)</button>
+        </div>
+      </section>
+
+      <!-- Subject Cards / Switcher -->
+      <section id="materia-grid" class="materia-grid" aria-label="Escolha a matéria"></section>
+
+      <!-- Simulado Oficial INB (visível somente no modelo INB 2026) -->
+      <section id="official-action-section" class="official-action hidden">
+        <button id="btn-start-official" class="btn btn-official" type="button">
+          <span class="btn-hero-title">Simulado Oficial INB (/150 pts)</span>
+          <span id="official-subtitle" class="btn-hero-sub">30 Geo · 10 PT · 10 Normas · 10 Ing</span>
+        </button>
+      </section>
+
+      <!-- Global Stats of active subject -->
+      <section class="stats-grid" aria-label="Progresso na matéria">
+        <div class="stat-card">
+          <span class="stat-value" id="stat-answered">0</span>
+          <span class="stat-label">Respondidas</span>
+          <span class="stat-sub" id="stat-pool-total">de 0</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value accent-blue" id="stat-accuracy">—</span>
+          <span class="stat-label">Acerto Geral</span>
+          <span class="stat-sub" id="stat-accuracy-sub">bruto</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value accent-green" id="stat-mastery">—</span>
+          <span class="stat-label">Domínio [C]</span>
+          <span class="stat-sub">certeza</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value accent-amber" id="stat-false-hits">0</span>
+          <span class="stat-label">Falsos Acertos</span>
+          <span class="stat-sub">Dúvida / Chute</span>
+        </div>
+      </section>
+
+      <!-- Filters -->
+      <section class="card filter-card" aria-label="Filtros ativos">
+        <div class="filter-row">
+          <span class="filter-label">Período</span>
+          <div class="segmented" role="group" aria-label="Filtro de período">
+            <button type="button" class="seg-btn" data-period="2023-2025">2023–2026</button>
+            <button type="button" class="seg-btn active" data-period="all">Todos</button>
+          </div>
+        </div>
+        <div class="filter-row hidden" id="filter-banca-row">
+          <span class="filter-label">Banca</span>
+          <div class="segmented" role="group" aria-label="Filtro de banca">
+            <button type="button" class="seg-btn active" data-banca="all">Todas</button>
+            <button type="button" class="seg-btn" data-banca="FGV">Só FGV</button>
+          </div>
+        </div>
+        <div class="filter-row">
+          <span class="filter-label">Status</span>
+          <div class="segmented segmented-3" role="group" aria-label="Filtro de status">
+            <button type="button" class="seg-btn active" data-status="all">Todas</button>
+            <button type="button" class="seg-btn" data-status="unanswered">Não resp.</button>
+            <button type="button" class="seg-btn" data-status="review">Erros/Dúv.</button>
+          </div>
+        </div>
+        <div class="filter-meta">
+          <span id="filter-summary-text" class="muted">0 questões no filtro atual</span>
+          <span id="dataset-badge" class="pill pill-subtle">v2</span>
+        </div>
+      </section>
+
+      <!-- Quick 10 of active subject -->
+      <section class="hero-action">
+        <button id="btn-start-simulado" class="btn btn-hero" type="button">
+          <span id="simulado-title" class="btn-hero-title">Treino Rápido (10 aleatórias)</span>
+          <span id="simulado-subtitle" class="btn-hero-sub">Pool filtrado pronto para começar</span>
+        </button>
+      </section>
+
+      <!-- Por Tema -->
+      <section class="section-block" aria-label="Praticar por tema">
+        <div class="section-head">
+          <h2 id="tema-section-title">Por Tema do Edital</h2>
+          <div class="qty-picker" role="group" aria-label="Quantidade por bateria">
+            <button type="button" class="qty-btn" data-qty="5">5</button>
+            <button type="button" class="qty-btn active" data-qty="10">10</button>
+            <button type="button" class="qty-btn" data-qty="15">15</button>
+          </div>
+        </div>
+        <div id="tema-list" class="tema-list"></div>
+      </section>
+
+      <!-- Por Prova -->
+      <section class="section-block" aria-label="Praticar por prova">
+        <div class="section-head">
+          <h2>Por Prova</h2>
+          <span id="prova-count-label" class="muted small"></span>
+        </div>
+        <div class="card prova-card">
+          <input id="prova-search" class="text-input" type="search" placeholder="Filtrar prova (ex.: CPRM, AMAZUL, MPU...)" autocomplete="off">
+          <select id="prova-select" class="select-input" aria-label="Selecione uma prova"></select>
+          <button id="btn-start-prova" class="btn btn-secondary btn-full" type="button">Iniciar prova selecionada</button>
+        </div>
+      </section>
+
+      <footer class="home-footer">
+        <p class="muted small">Estudo ativo local · Histórico salvo no seu navegador</p>
+      </footer>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="view-quiz" class="view hidden" aria-label="Questão">
+      <header class="quiz-topbar">
+        <button id="btn-exit-quiz" class="btn-ghost" type="button">← Sair</button>
+        <div class="quiz-progress-wrap">
+          <span id="quiz-counter" class="quiz-counter">Q 1/10</span>
+          <div class="progress-bar" aria-hidden="true">
+            <div id="quiz-progress-fill" class="progress-fill"></div>
+          </div>
+        </div>
+        <span id="quiz-tema-pill" class="pill pill-accent">Tema</span>
+      </header>
+
+      <main class="quiz-main">
+        <div class="quiz-meta-row">
+          <span id="quiz-source" class="muted small"></span>
+          <div class="quiz-badges">
+            <span id="quiz-banca-badge" class="pill pill-subtle">FGV</span>
+            <span id="quiz-id-badge" class="pill pill-subtle"></span>
+            <span id="quiz-underline-badge" class="pill pill-info hidden" title="Sublinhados recuperados a partir do comentário/padrão da questão"><u>ab</u> rec.</span>
+          </div>
+        </div>
+
+        <details id="texto-base-drawer" class="texto-base-drawer hidden">
+          <summary class="texto-base-summary">
+            <span id="texto-base-title">Texto-Base</span>
+            <span class="texto-base-chevron" aria-hidden="true">▾</span>
+          </summary>
+          <div id="texto-base-content" class="texto-base-body"></div>
+          <p id="texto-base-source" class="texto-base-source muted small"></p>
+        </details>
+
+        <article class="card question-card">
+          <div id="quiz-enunciado" class="question-text"></div>
+        </article>
+
+        <div id="quiz-alternativas" class="alt-list" role="radiogroup" aria-label="Alternativas"></div>
+
+        <section id="quiz-confidence-section" class="card confidence-card">
+          <div class="confidence-head">
+            <span class="confidence-title">Grau de confiança <span class="required-dot">*</span></span>
+            <span class="muted small">obrigatório para confirmar</span>
+          </div>
+          <div class="confidence-grid" role="group" aria-label="Grau de confiança">
+            <button type="button" class="conf-btn" data-conf="C">
+              <span class="conf-key">[C]</span>
+              <span class="conf-lbl">Certeza</span>
+            </button>
+            <button type="button" class="conf-btn" data-conf="D">
+              <span class="conf-key">[D]</span>
+              <span class="conf-lbl">Dúvida</span>
+            </button>
+            <button type="button" class="conf-btn" data-conf="X">
+              <span class="conf-key">[X]</span>
+              <span class="conf-lbl">Chute</span>
+            </button>
+          </div>
+          <input id="quiz-note-input" class="text-input note-input" type="text" maxlength="240" placeholder="Meu raciocínio (1 linha, opcional)..." autocomplete="off">
+        </section>
+
+        <section id="quiz-feedback" class="card feedback-card hidden" aria-live="polite">
+          <div id="feedback-banner" class="feedback-banner"></div>
+          <div id="feedback-comment-wrap" class="feedback-comment-wrap hidden">
+            <h3>Comentário</h3>
+            <div id="feedback-comment" class="feedback-comment"></div>
+          </div>
+        </section>
+      </main>
+
+      <div class="quiz-action-bar">
+        <button id="btn-confirm-answer" class="btn btn-primary btn-full" type="button" disabled>Confirmar Resposta</button>
+        <button id="btn-next-question" class="btn btn-primary btn-full hidden" type="button">Próxima Questão →</button>
+      </div>
+    </section>
+
+    <!-- SUMMARY -->
+    <section id="view-summary" class="view hidden" aria-label="Resumo da bateria">
+      <header class="topbar">
+        <div>
+          <h1 class="brand-title">Resumo da Bateria</h1>
+          <p id="summary-mode-label" class="brand-sub"></p>
+        </div>
+        <button id="btn-summary-home" class="btn-ghost" type="button">Início</button>
+      </header>
+
+      <!-- Official INB Weighted Score Panel -->
+      <section id="official-score-card" class="card official-score-card hidden" aria-label="Nota ponderada INB">
+        <div class="official-score-head">
+          <div>
+            <h2>Nota Ponderada INB</h2>
+            <p id="official-score-sub" class="muted small"></p>
+          </div>
+          <span id="official-status-pill" class="pill pill-accent">—</span>
+        </div>
+        <div class="official-score-value">
+          <span id="official-pts">0</span>
+          <span id="official-pts-max" class="muted">/150 pts</span>
+        </div>
+        <div id="official-criteria-list" class="criteria-list"></div>
+        <div id="official-breakdown-list" class="breakdown-list"></div>
+      </section>
+
+      <section class="stats-grid summary-stats">
+        <div class="stat-card">
+          <span class="stat-value accent-green" id="sum-real-hits">0</span>
+          <span class="stat-label">Acertos [C]</span>
+          <span class="stat-sub">domínio real</span>
+        </div>
+        <div class="stat-card stat-card-amber">
+          <span class="stat-value accent-amber" id="sum-false-hits">0</span>
+          <span class="stat-label">Falsos Acertos</span>
+          <span class="stat-sub">Dúvida ou Chute</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value accent-red" id="sum-errors">0</span>
+          <span class="stat-label">Erros</span>
+          <span class="stat-sub">vão p/ autópsia</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value accent-blue" id="sum-mastery">0%</span>
+          <span class="stat-label">Domínio Real</span>
+          <span class="stat-sub" id="sum-raw-accuracy">bruto: 0%</span>
+        </div>
+      </section>
+
+      <section class="card export-card">
+        <div class="export-head">
+          <h2>Relatório de Autópsia (.md)</h2>
+          <span id="sum-autopsy-count" class="pill pill-amber">0 itens</span>
+        </div>
+        <p class="muted small">Exporta apenas <strong>Erros</strong> e <strong>Falsos Acertos [D/X]</strong> com a <strong>Instrução para IA</strong> específica da matéria.</p>
+        <div class="export-actions">
+          <button id="btn-copy-md" class="btn btn-primary btn-full" type="button">Copiar .md para Autópsia</button>
+          <button id="btn-download-md" class="btn btn-secondary btn-full" type="button">Baixar .md</button>
+        </div>
+        <details id="md-preview-details" class="md-preview-details">
+          <summary>Visualizar Markdown gerado</summary>
+          <pre id="md-preview-code" class="md-preview-code"></pre>
+        </details>
+      </section>
+
+      <section class="section-block">
+        <h2>Desempenho por Tema</h2>
+        <div id="summary-tema-list" class="tema-summary-list"></div>
+      </section>
+
+      <div class="summary-footer-actions">
+        <button id="btn-new-battery" class="btn btn-primary btn-full" type="button">Nova Bateria</button>
+        <button id="btn-back-home" class="btn btn-secondary btn-full" type="button">Voltar ao Início</button>
+      </div>
+    </section>
+
+    <!-- SETTINGS / BACKUP MODAL -->
+    <div id="modal-settings" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-settings-title">
+      <div class="modal-sheet">
+        <div class="modal-head">
+          <h2 id="modal-settings-title">Configurações e Backup</h2>
+          <button id="btn-close-settings" class="icon-btn" type="button" aria-label="Fechar">✕</button>
+        </div>
+        <p class="muted small">Seu histórico de todas as matérias (incluindo Português v1/v2) fica salvo localmente neste aparelho.</p>
+        <div class="modal-actions">
+          <button id="btn-export-backup" class="btn btn-secondary btn-full" type="button">Exportar progresso (JSON)</button>
+          <label class="btn btn-secondary btn-full file-btn" for="input-import-backup">
+            Importar progresso (JSON)
+          </label>
+          <input id="input-import-backup" class="sr-only" type="file" accept=".json,application/json">
+          <hr class="divider">
+          <button id="btn-reset-progress" class="btn btn-danger btn-full" type="button">Zerar todo o progresso</button>
+        </div>
+        <p id="settings-info" class="muted small modal-info"></p>
+      </div>
+    </div>
+
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  </div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
